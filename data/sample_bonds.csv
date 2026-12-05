@@ -1,0 +1,21 @@
+issuer,face_value,coupon_rate,coupon_frequency,issue_date,maturity_date,day_count,business_day_convention,end_of_month,redemption_value,bond_type,yield_rate
+Fictional Issuer 01,1000,0.028,annual,2020-01-15,2028-01-15,30/360 US,Following,true,1000,fixed-coupon,0.032
+Fictional Issuer 02,1000,0.032,semi-annual,2021-01-15,2029-01-15,30E/360,Modified Following,false,1000,fixed-coupon,0.035
+Fictional Issuer 03,1000,0.036,quarterly,2022-01-15,2030-01-15,ACT/360,Preceding,false,1000,fixed-coupon,0.038
+Fictional Issuer 04,1000,0.04,monthly,2023-01-15,2031-01-15,ACT/365 Fixed,Unadjusted,true,1000,fixed-coupon,0.041
+Fictional Issuer 05,1000,0.0,zero,2020-01-15,2032-01-15,ACT/ACT ISDA,Following,false,1000,zero-coupon,0.044
+Fictional Issuer 06,1000,0.048,annual,2021-01-15,2028-01-15,30/360 US,Modified Following,false,1000,fixed-coupon,0.047
+Fictional Issuer 07,1000,0.052,semi-annual,2022-01-15,2029-01-15,30E/360,Preceding,true,1000,fixed-coupon,0.05
+Fictional Issuer 08,1000,0.056,quarterly,2023-01-15,2030-01-15,ACT/360,Unadjusted,false,1000,fixed-coupon,0.032
+Fictional Issuer 09,1000,0.06,monthly,2020-01-15,2031-01-15,ACT/365 Fixed,Following,false,1000,fixed-coupon,0.035
+Fictional Issuer 10,1000,0.0,zero,2021-01-15,2032-01-15,ACT/ACT ISDA,Modified Following,true,1000,zero-coupon,0.038
+Fictional Issuer 11,1000,0.032,annual,2022-01-15,2028-01-15,30/360 US,Preceding,false,1000,fixed-coupon,0.041
+Fictional Issuer 12,1000,0.036,semi-annual,2023-01-15,2029-01-15,30E/360,Unadjusted,false,1000,fixed-coupon,0.044
+Fictional Issuer 13,1000,0.04,quarterly,2020-01-15,2030-01-15,ACT/360,Following,true,1000,fixed-coupon,0.047
+Fictional Issuer 14,1000,0.044,monthly,2021-01-15,2031-01-15,ACT/365 Fixed,Modified Following,false,1000,fixed-coupon,0.05
+Fictional Issuer 15,1000,0.0,zero,2022-01-15,2032-01-15,ACT/ACT ISDA,Preceding,false,1000,zero-coupon,0.032
+Fictional Issuer 16,1000,0.052,annual,2023-01-15,2028-01-15,30/360 US,Unadjusted,true,1000,fixed-coupon,0.035
+Fictional Issuer 17,1000,0.056,semi-annual,2020-01-15,2029-01-15,30E/360,Following,false,1000,fixed-coupon,0.038
+Fictional Issuer 18,1000,0.06,quarterly,2021-01-15,2030-01-15,ACT/360,Modified Following,false,1000,fixed-coupon,0.041
+Fictional Issuer 19,1000,0.028,monthly,2022-01-15,2031-01-15,ACT/365 Fixed,Preceding,true,1000,fixed-coupon,0.044
+Fictional Issuer 20,1000,0.0,zero,2023-01-15,2032-01-15,ACT/ACT ISDA,Unadjusted,false,1000,zero-coupon,0.047

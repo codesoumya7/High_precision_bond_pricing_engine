@@ -1,0 +1,11 @@
+{
+  "elasticity": 1.273100096716509,
+  "standard_error": 0.0095979290997048,
+  "confidence_interval_95": [
+    1.2542881556810874,
+    1.2919120377519304
+  ],
+  "r_squared": 0.9995455118825793,
+  "classification": "elastic",
+  "revenue_price_direction": "decrease"
+}

@@ -1,0 +1,13 @@
+Integration validation record
+==============================
+
+Automated tests: 89 passed, 1 skipped.
+Skipped test module: Hypothesis property tests; Hypothesis is pinned in requirements.txt but could not be installed because package-index network access was unavailable in this environment.
+Python syntax: all source and test files parsed successfully.
+CLI: help, CSV pricing command (20 sample bonds), and benchmark command smoke-tested.
+API: health, pricing, yield, risk, batch and elasticity route tests passed; price response includes dirty, clean and accrued values.
+Demo: completed with sample files; scalar/vector parity and financial invariant self-check passed; wrote CSV/JSON outputs.
+Benchmark: full 1K, 10K, 100K and 1M vectorized kernel runs completed; Decimal scalar sample percentiles recorded in output/benchmark.json.
+Lint: Ruff could not be run because Ruff is not installed and network access to install it was unavailable.
+Docker/Python target: Docker executable and Python 3.11 interpreter were not available in this environment. Dockerfile pins python:3.11.13-slim-bookworm; build/run must be verified on a machine with Docker.
+Benchmark environment: Python 3.13.5, NumPy 2.3.5, Linux-6.18.64-x86_64-with-glibc2.41, CPU count 5.

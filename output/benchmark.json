@@ -1,0 +1,56 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cpu_count": 5,
+    "seed": 2026
+  },
+  "methodology": {
+    "vectorized": "full padded float64 cash-flow discounting kernel at each requested size",
+    "scalar": "Decimal reference discount loop over up to the first 1,000 rows with integer coupon-period exponents; not a full-size scalar run",
+    "repeats": 3
+  },
+  "results": [
+    {
+      "bonds": 1000,
+      "scalar_sample_bonds": 1000,
+      "p50_ms": 10.630134500047461,
+      "p95_ms": 11.33091499996226,
+      "p99_ms": 11.462062999962654,
+      "batch_median_ms": 0.1143420001881168,
+      "batch_bonds_per_second": 8745692.73193392,
+      "checksum": 641442.8280967769
+    },
+    {
+      "bonds": 10000,
+      "scalar_sample_bonds": 1000,
+      "p50_ms": 10.746650500095711,
+      "p95_ms": 12.044459349908719,
+      "p99_ms": 12.501701469864201,
+      "batch_median_ms": 3.0712450000009994,
+      "batch_bonds_per_second": 3256008.5567894275,
+      "checksum": 6346743.758689241
+    },
+    {
+      "bonds": 100000,
+      "scalar_sample_bonds": 1000,
+      "p50_ms": 10.541766500068661,
+      "p95_ms": 10.916624650053564,
+      "p99_ms": 10.936512130101619,
+      "batch_median_ms": 12.765907999892079,
+      "batch_bonds_per_second": 7833363.674628188,
+      "checksum": 63846942.39869402
+    },
+    {
+      "bonds": 1000000,
+      "scalar_sample_bonds": 1000,
+      "p50_ms": 10.546833999910632,
+      "p95_ms": 10.97793905000799,
+      "p99_ms": 11.178578210001433,
+      "batch_median_ms": 124.66477400016629,
+      "batch_bonds_per_second": 8021512.155459939,
+      "checksum": 638301079.5666399
+    }
+  ]
+}

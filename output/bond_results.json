@@ -1,0 +1,222 @@
+[
+  {
+    "issuer": "Fictional Issuer 01",
+    "dirty_price": 1019.2082871581928,
+    "clean_price": 992.2193982693038,
+    "accrued_interest": 26.98888888888889,
+    "yield_to_maturity": 0.032,
+    "modified_duration": 1.894029822482976,
+    "convexity": 5.54444619511319,
+    "dv01": 0.193041089119941,
+    "z_spread": -0.004602647470619559
+  },
+  {
+    "issuer": "Fictional Issuer 02",
+    "dirty_price": 1006.2649065024842,
+    "clean_price": 991.4204620580398,
+    "accrued_interest": 14.844444444444445,
+    "yield_to_maturity": 0.035,
+    "modified_duration": 2.824633419540325,
+    "convexity": 9.683338473311384,
+    "dv01": 0.2842329483817538,
+    "z_spread": -0.0022989868659806234
+  },
+  {
+    "issuer": "Fictional Issuer 03",
+    "dirty_price": 1002.3975301189205,
+    "clean_price": 994.4975301189205,
+    "accrued_interest": 7.8999999999999995,
+    "yield_to_maturity": 0.038,
+    "modified_duration": 3.7049976041423385,
+    "convexity": 15.365475132180798,
+    "dv01": 0.3713880447488798,
+    "z_spread": 0.0003486559796783695
+  },
+  {
+    "issuer": "Fictional Issuer 04",
+    "dirty_price": 997.5397824180016,
+    "clean_price": 995.5671796782756,
+    "accrued_interest": 1.9726027397260273,
+    "yield_to_maturity": 0.041,
+    "modified_duration": 4.542852970902906,
+    "convexity": 22.406752720197513,
+    "dv01": 0.4531676564151456,
+    "z_spread": 0.002989390149252813
+  },
+  {
+    "issuer": "Fictional Issuer 05",
+    "dirty_price": 771.0450059714105,
+    "clean_price": 771.0450059714105,
+    "accrued_interest": 0.0,
+    "yield_to_maturity": 0.044,
+    "modified_duration": 5.78386605783866,
+    "convexity": 38.99320816298618,
+    "dv01": 0.44596210391040486,
+    "z_spread": 0.004540311378207207
+  },
+  {
+    "issuer": "Fictional Issuer 06",
+    "dirty_price": 1048.1275358278706,
+    "clean_price": 1001.8608691612039,
+    "accrued_interest": 46.266666666666666,
+    "yield_to_maturity": 0.047,
+    "modified_duration": 1.815666959281237,
+    "convexity": 5.220820743908772,
+    "dv01": 0.19030505359155256,
+    "z_spread": 0.009805115065546488
+  },
+  {
+    "issuer": "Fictional Issuer 07",
+    "dirty_price": 1029.670219130839,
+    "clean_price": 1005.5479969086168,
+    "accrued_interest": 24.122222222222224,
+    "yield_to_maturity": 0.05,
+    "modified_duration": 2.7140976262213856,
+    "convexity": 9.159503337933357,
+    "dv01": 0.27946254975338647,
+    "z_spread": 0.012415303950774614
+  },
+  {
+    "issuer": "Fictional Issuer 08",
+    "dirty_price": 1105.8769510769357,
+    "clean_price": 1093.588062188047,
+    "accrued_interest": 12.288888888888888,
+    "yield_to_maturity": 0.032,
+    "modified_duration": 3.587378455343778,
+    "convexity": 14.73271617217056,
+    "dv01": 0.3967199148554664,
+    "z_spread": -0.005562839128856467
+  },
+  {
+    "issuer": "Fictional Issuer 09",
+    "dirty_price": 1118.3814708202744,
+    "clean_price": 1115.4225667106855,
+    "accrued_interest": 2.958904109589041,
+    "yield_to_maturity": 0.035,
+    "modified_duration": 4.378344330451971,
+    "convexity": 21.303740224991902,
+    "dv01": 0.48966591720484853,
+    "z_spread": -0.0029470958844513007
+  },
+  {
+    "issuer": "Fictional Issuer 10",
+    "dirty_price": 798.352354723866,
+    "clean_price": 798.352354723866,
+    "accrued_interest": 0.0,
+    "yield_to_maturity": 0.038,
+    "modified_duration": 5.817298809618075,
+    "convexity": 39.44529955369606,
+    "dv01": 0.46442542027909334,
+    "z_spread": -0.0012233933384209195
+  },
+  {
+    "issuer": "Fictional Issuer 11",
+    "dirty_price": 1013.5776619219362,
+    "clean_price": 982.7332174774917,
+    "accrued_interest": 30.844444444444445,
+    "yield_to_maturity": 0.041,
+    "modified_duration": 1.8662594406237019,
+    "convexity": 5.411952121253784,
+    "dv01": 0.1891598880367112,
+    "z_spread": 0.004229715459018735
+  },
+  {
+    "issuer": "Fictional Issuer 12",
+    "dirty_price": 994.1809773686241,
+    "clean_price": 977.480977368624,
+    "accrued_interest": 16.7,
+    "yield_to_maturity": 0.044,
+    "modified_duration": 2.7915543206055955,
+    "convexity": 9.510502183439554,
+    "dv01": 0.2775310202837276,
+    "z_spread": 0.006529880217271966
+  },
+  {
+    "issuer": "Fictional Issuer 13",
+    "dirty_price": 985.3029544607789,
+    "clean_price": 976.5251766830011,
+    "accrued_interest": 8.777777777777777,
+    "yield_to_maturity": 0.047,
+    "modified_duration": 3.6623640967441826,
+    "convexity": 15.111638613889873,
+    "dv01": 0.36085381648331255,
+    "z_spread": 0.009252181000647397
+  },
+  {
+    "issuer": "Fictional Issuer 14",
+    "dirty_price": 975.6260891996374,
+    "clean_price": 973.4562261859387,
+    "accrued_interest": 2.16986301369863,
+    "yield_to_maturity": 0.05,
+    "modified_duration": 4.487931477253414,
+    "convexity": 22.034062733924507,
+    "dv01": 0.43785430357487,
+    "z_spread": 0.011959608788743026
+  },
+  {
+    "issuer": "Fictional Issuer 15",
+    "dirty_price": 826.7936177625452,
+    "clean_price": 826.7936177625452,
+    "accrued_interest": 0.0,
+    "yield_to_maturity": 0.032,
+    "modified_duration": 5.851120314325156,
+    "convexity": 39.905299159767765,
+    "dv01": 0.48376689326448163,
+    "z_spread": -0.0070205110228016565
+  },
+  {
+    "issuer": "Fictional Issuer 16",
+    "dirty_price": 1082.9486480360058,
+    "clean_price": 1032.8264258137835,
+    "accrued_interest": 50.12222222222222,
+    "yield_to_maturity": 0.035,
+    "modified_duration": 1.8298169549153647,
+    "convexity": 5.3196093627616285,
+    "dv01": 0.1981597797478955,
+    "z_spread": -0.0015980076204868965
+  },
+  {
+    "issuer": "Fictional Issuer 17",
+    "dirty_price": 1077.118276312374,
+    "clean_price": 1051.1404985345962,
+    "accrued_interest": 25.977777777777778,
+    "yield_to_maturity": 0.038,
+    "modified_duration": 2.720162834663916,
+    "convexity": 9.223451499846233,
+    "dv01": 0.29299371037621785,
+    "z_spread": 0.0006786718671492054
+  },
+  {
+    "issuer": "Fictional Issuer 18",
+    "dirty_price": 1086.723038679854,
+    "clean_price": 1073.5563720131872,
+    "accrued_interest": 13.166666666666666,
+    "yield_to_maturity": 0.041,
+    "modified_duration": 3.546934296620411,
+    "convexity": 14.49276882454568,
+    "dv01": 0.3854535216821124,
+    "z_spread": 0.0033555131739149147
+  },
+  {
+    "issuer": "Fictional Issuer 19",
+    "dirty_price": 929.3145217085446,
+    "clean_price": 927.9336997907363,
+    "accrued_interest": 1.380821917808219,
+    "yield_to_maturity": 0.044,
+    "modified_duration": 4.661487946279338,
+    "convexity": 23.200826665658457,
+    "dv01": 0.43319884412467285,
+    "z_spread": 0.005949451622200286
+  },
+  {
+    "issuer": "Fictional Issuer 20",
+    "dirty_price": 757.8004026993959,
+    "clean_price": 757.8004026993959,
+    "accrued_interest": 0.0,
+    "yield_to_maturity": 0.047,
+    "modified_duration": 5.767293375724511,
+    "convexity": 38.77007152133628,
+    "dv01": 0.43704572426095933,
+    "z_spread": 0.007409753806086883
+  }
+]
